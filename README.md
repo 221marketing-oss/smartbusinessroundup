@@ -1,2 +1,0 @@
-# smartbusinessroundup
-Smart Business Roundup

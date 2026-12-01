@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://221marketing-oss.github.io/smartbusinessroundup/sitemap.xml
